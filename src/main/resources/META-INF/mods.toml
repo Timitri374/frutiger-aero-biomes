@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="logo.png"
+authors="TON_PSEUDO"
+description='''
+Ajoute le biome Aero Meadow : prairies vert éclatant, ciel azur, eau turquoise,
+cristaux de verre translucide et fleurs de rosée. Esthétique Frutiger Aero (2004-2013).
+Nécessite TerraBlender.
+'''
+
+[[dependencies.${mod_id}]]
+modId="forge"
+mandatory=true
+versionRange="[47.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="terrablender"
+mandatory=true
+versionRange="[3.0.1.0,)"
+ordering="AFTER"
+side="BOTH"
