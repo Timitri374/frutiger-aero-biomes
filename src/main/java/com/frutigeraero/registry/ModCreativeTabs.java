@@ -19,6 +19,8 @@ public class ModCreativeTabs {
                     .displayItems((params, output) -> {
                         output.accept(ModItems.AERO_GLASS.get());
                         output.accept(ModItems.DEW_FLOWER.get());
+                        output.accept(ModItems.AERO_BUBBLE.get());
+                        output.accept(ModItems.AERO_VILLAGER_SPAWN_EGG.get());
                     })
                     .build());
 }

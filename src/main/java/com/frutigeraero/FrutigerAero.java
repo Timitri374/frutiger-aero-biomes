@@ -2,6 +2,7 @@ package com.frutigeraero;
 
 import com.frutigeraero.registry.ModBlocks;
 import com.frutigeraero.registry.ModCreativeTabs;
+import com.frutigeraero.registry.ModEntities;
 import com.frutigeraero.registry.ModItems;
 import com.frutigeraero.worldgen.AeroRegion;
 import com.frutigeraero.worldgen.AeroSurfaceRules;
@@ -20,6 +21,7 @@ public class FrutigerAero {
     public FrutigerAero() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         ModBlocks.BLOCKS.register(bus);
+        ModEntities.ENTITY_TYPES.register(bus);
         ModItems.ITEMS.register(bus);
         ModCreativeTabs.TABS.register(bus);
         bus.addListener(this::commonSetup);
