@@ -1,29 +1,21 @@
 # Frutiger Aero Biomes
 
-Un voyage nostalgique 2004-2013 : le biome **Prairie Aero**, avec ciel azur éclatant, herbe vert fluo,
-eau turquoise cristalline, particules scintillantes et petits lagons de sable clair.
+Un voyage nostalgique 2004-2013 : une **dimension Aero** avec ciel azur, herbe vert fluo, eau turquoise,
+éternel après-midi, villages cristallins et bulles de verre flottant dans le ciel.
 
 ## Contenu
-- **Aero Meadow** : nouveau biome de surface (remplace une partie des plaines)
-- **Verre Aero** : verre translucide bleu glacé, lumineux. Cristaux naturels dans le biome
-- **Fleur de rosée** : petite fleur qui brille doucement
-- Faune : lapins, moutons, vaches, poules, allays, poissons tropicaux dans les lacs
+- **Dimension Aero** : monde presque plat avec de longues collines de 3 à 5 blocs, petits lagons, sable clair
+- **Villages Aero** : 7 à 10 maisons (dôme de verre, cube blanc, tour à bulle, pavillon à bassin), place centrale, jardins
+- **Bulles du ciel** : sphères de verre bleu ciel, vert clair et blanc, de tailles différentes
+- **Habitants Aero** : silhouettes de bulles translucides qui se promènent dans les villages
+  (bruits de bulles, bulles autour d'eux, éclatent en mourant)
+- **Bulle Aero** : clic droit pour voyager entre l'Overworld et la dimension (4 Verre Aero + 1 perle de l'Ender en croix)
+- **Faune** : poissons tropicaux dans les lacs, Allays dans la nature
+- **Verre Aero** et **Fleur de rosée**
 
-## Prérequis
-TerraBlender (Forge) – Minecraft 1.20.1 / Forge 47+
+## Utilisation
+- Fabrique une Bulle Aero, puis clic droit.
+- Pour tester : `/execute in frutigeraero:aero_dimension run tp @s ~ 100 ~`
+- Trouver un village : `/locate structure frutigeraero:aero_village`
 
-## Commande utile
-`/locate biome frutigeraero:aero_meadow`
-
-## Dimension Aero (v1.1.0)
-- **Dimension Aero** : un monde entier en Prairie Aero, avec un éternel après-midi (pas de nuit)
-- **Bulle Aero** : clic droit pour voyager entre l'Overworld et la dimension Aero.
-  Recette : 4 Verre Aero + 1 perle de l'Ender, en croix.
-- Commande : `/execute in frutigeraero:aero_dimension run tp @s ~ 100 ~`
-
-## Dimension Aero plate + villages (v1.2.0)
-- **Relief** : monde presque plat, longues collines de 3 à 5 blocs de haut maximum, petits plans d'eau et fonds de sable clair.
-- **Villages Aero** : place centrale (fontaine à bulle + cloche), 3 grandes rues et 1 petite rue, de **7 à 10 maisons** par village.
-  4 modèles : maison dôme de verre, maison cube blanc, tour à bulle, pavillon avec bassin. Jardins décoratifs.
-- **Habitants Aero** : translucides (bleu ciel, vert clair, blanc), 1,5 bloc de haut, comportement de villageois
-  (lits, métiers, commerce), bulles à la place des particules vanilla.
+Minecraft 1.20.1 / Forge 47+. Aucune dépendance.

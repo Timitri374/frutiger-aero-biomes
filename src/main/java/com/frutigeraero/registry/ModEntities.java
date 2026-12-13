@@ -1,7 +1,7 @@
 package com.frutigeraero.registry;
 
 import com.frutigeraero.FrutigerAero;
-import com.frutigeraero.entity.AeroVillager;
+import com.frutigeraero.entity.AeroDweller;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraftforge.registries.DeferredRegister;
@@ -12,9 +12,9 @@ public class ModEntities {
     public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
             DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, FrutigerAero.MODID);
 
-    public static final RegistryObject<EntityType<AeroVillager>> AERO_VILLAGER = ENTITY_TYPES.register("aero_villager",
-            () -> EntityType.Builder.of(AeroVillager::new, MobCategory.MISC)
+    public static final RegistryObject<EntityType<AeroDweller>> AERO_DWELLER = ENTITY_TYPES.register("aero_dweller",
+            () -> EntityType.Builder.of(AeroDweller::new, MobCategory.CREATURE)
                     .sized(0.6F, 1.5F)
                     .clientTrackingRange(10)
-                    .build(FrutigerAero.MODID + ":aero_villager"));
+                    .build(FrutigerAero.MODID + ":aero_dweller"));
 }

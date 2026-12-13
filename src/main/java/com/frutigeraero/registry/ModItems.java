@@ -23,6 +23,6 @@ public class ModItems {
     public static final RegistryObject<Item> AERO_BUBBLE = ITEMS.register("aero_bubble",
             () -> new AeroBubbleItem(new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
 
-    public static final RegistryObject<Item> AERO_VILLAGER_SPAWN_EGG = ITEMS.register("aero_villager_spawn_egg",
-            () -> new ForgeSpawnEggItem(ModEntities.AERO_VILLAGER, 0x7FD4FF, 0xFFFFFF, new Item.Properties()));
+    public static final RegistryObject<Item> AERO_DWELLER_SPAWN_EGG = ITEMS.register("aero_dweller_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.AERO_DWELLER, 0x7FD4FF, 0xFFFFFF, new Item.Properties()));
 }

@@ -11,6 +11,6 @@ import net.minecraftforge.fml.common.Mod;
 public class ClientSetup {
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
-        event.registerEntityRenderer(ModEntities.AERO_VILLAGER.get(), AeroVillagerRenderer::new);
+        event.registerEntityRenderer(ModEntities.AERO_DWELLER.get(), AeroDwellerRenderer::new);
     }
 }
