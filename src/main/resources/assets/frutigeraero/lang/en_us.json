@@ -1,0 +1,19 @@
+{
+  "itemGroup.frutigeraero": "Frutiger Aero",
+  "block.frutigeraero.aero_glass": "Aero Glass",
+  "block.frutigeraero.dew_flower": "Dew Flower",
+  "biome.frutigeraero.aero_meadow": "Aero Meadow",
+  "item.frutigeraero.aero_bubble": "Aero Bubble",
+  "item.frutigeraero.aero_bubble.tooltip": "Right-click: travel between the Overworld and the Aero dimension",
+  "item.frutigeraero.aero_bubble.missing": "The Aero dimension is not available in this world",
+  "item.frutigeraero.aero_dweller_spawn_egg": "Aero Dweller Spawn Egg",
+  "entity.frutigeraero.aero_dweller": "Aero Dweller",
+  "subtitles.entity.aero_dweller.ambient": "Aero Dweller bubbles",
+  "subtitles.entity.aero_dweller.hurt": "Aero Dweller pops",
+  "subtitles.entity.aero_dweller.burst": "Aero Dweller bursts",
+  "block.frutigeraero.gloss_block": "Gloss Block",
+  "block.frutigeraero.aqua_gel_block": "Aqua Gel Block",
+  "block.frutigeraero.lime_gel_block": "Lime Gel Block",
+  "block.frutigeraero.bubble_glass": "Bubble Glass",
+  "block.frutigeraero.aero_lantern": "Aero Lantern"
+}
