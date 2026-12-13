@@ -1,0 +1,11 @@
+{
+  "type": "frutigeraero:aero",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "frutigeraero:aero_flat",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "frutigeraero:aero_meadow"
+    }
+  }
+}

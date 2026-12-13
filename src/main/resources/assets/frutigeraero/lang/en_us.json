@@ -1,0 +1,11 @@
+{
+  "itemGroup.frutigeraero": "Frutiger Aero",
+  "block.frutigeraero.aero_glass": "Aero Glass",
+  "block.frutigeraero.dew_flower": "Dew Flower",
+  "biome.frutigeraero.aero_meadow": "Aero Meadow",
+  "item.frutigeraero.aero_bubble": "Aero Bubble",
+  "item.frutigeraero.aero_bubble.tooltip": "Right-click: travel between the Overworld and the Aero dimension",
+  "item.frutigeraero.aero_bubble.missing": "The Aero dimension is not available in this world",
+  "item.frutigeraero.aero_dweller_spawn_egg": "Aero Dweller Spawn Egg",
+  "entity.frutigeraero.aero_dweller": "Aero Dweller"
+}
