@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "minecraft:light_blue_dye"
+    },
+    {
+      "item": "frutigeraero:aero_glass"
+    }
+  ],
+  "result": {
+    "item": "frutigeraero:aqua_gel_block",
+    "count": 2
+  }
+}
