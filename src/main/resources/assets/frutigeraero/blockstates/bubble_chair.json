@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frutigeraero:block/bubble_chair"
+    },
+    "facing=east": {
+      "model": "frutigeraero:block/bubble_chair",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frutigeraero:block/bubble_chair",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frutigeraero:block/bubble_chair",
+      "y": 270
+    }
+  }
+}

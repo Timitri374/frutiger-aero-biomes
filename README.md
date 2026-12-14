@@ -8,7 +8,7 @@ Pousse ce dossier sur GitHub : l'onglet Actions fabrique le jar automatiquement
 (fichier `.github/workflows/build.yml`) → télécharge l'artefact `frutigeraero-jar`.
 
 ## Construire en local (optionnel)
-Java 17, puis `gradle build` (Gradle 8.1.1) → `build/libs/frutigeraero-1.4.0.jar`.
+Java 17, puis `gradle build` (Gradle 8.1.1) → `build/libs/frutigeraero-1.5.0.jar`.
 
 ## Publier sur Modrinth
 Projet de type Mod, loader Forge, jeu 1.20.1, côtés Client + Serveur « required », licence MIT.

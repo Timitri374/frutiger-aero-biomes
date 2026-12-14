@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frutigeraero:block/aero_locker"
+    },
+    "facing=east": {
+      "model": "frutigeraero:block/aero_locker",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frutigeraero:block/aero_locker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frutigeraero:block/aero_locker",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "frutigeraero:block/aqua_gel_sofa"
+    },
+    "facing=east": {
+      "model": "frutigeraero:block/aqua_gel_sofa",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "frutigeraero:block/aqua_gel_sofa",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "frutigeraero:block/aqua_gel_sofa",
+      "y": 270
+    }
+  }
+}
