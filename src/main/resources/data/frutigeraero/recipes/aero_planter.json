@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " F ",
+    "G G",
+    " G "
+  ],
+  "key": {
+    "F": {
+      "item": "frutigeraero:dew_flower"
+    },
+    "G": {
+      "item": "frutigeraero:gloss_block"
+    }
+  },
+  "result": {
+    "item": "frutigeraero:aero_planter",
+    "count": 1
+  }
+}

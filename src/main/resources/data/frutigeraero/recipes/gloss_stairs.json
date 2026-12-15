@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "G  ",
+    "GG ",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "frutigeraero:gloss_block"
+    }
+  },
+  "result": {
+    "item": "frutigeraero:gloss_stairs",
+    "count": 4
+  }
+}

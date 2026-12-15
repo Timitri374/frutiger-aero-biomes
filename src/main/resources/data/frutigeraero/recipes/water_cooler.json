@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " A ",
+    "GWG",
+    "GGG"
+  ],
+  "key": {
+    "A": {
+      "item": "frutigeraero:aqua_gel_block"
+    },
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "G": {
+      "item": "frutigeraero:gloss_block"
+    }
+  },
+  "result": {
+    "item": "frutigeraero:water_cooler",
+    "count": 1
+  }
+}

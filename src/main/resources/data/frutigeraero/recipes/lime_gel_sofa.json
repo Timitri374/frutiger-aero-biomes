@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A  ",
+    "AAA",
+    "G G"
+  ],
+  "key": {
+    "A": {
+      "item": "frutigeraero:lime_gel_block"
+    },
+    "G": {
+      "item": "frutigeraero:gloss_block"
+    }
+  },
+  "result": {
+    "item": "frutigeraero:lime_gel_sofa",
+    "count": 1
+  }
+}

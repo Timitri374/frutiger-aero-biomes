@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " L ",
+    " G ",
+    "GGG"
+  ],
+  "key": {
+    "L": {
+      "item": "frutigeraero:aero_lantern"
+    },
+    "G": {
+      "item": "frutigeraero:gloss_block"
+    }
+  },
+  "result": {
+    "item": "frutigeraero:orb_lamp",
+    "count": 1
+  }
+}
