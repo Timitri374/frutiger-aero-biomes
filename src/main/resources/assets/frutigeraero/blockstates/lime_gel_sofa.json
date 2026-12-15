@@ -1,0 +1,273 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_base"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "left": "arm"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_arm_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "left": "none"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_ext_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "left": "back"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_back_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "right": "arm"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_arm_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "right": "none"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_ext_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "right": "back"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_back_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_base",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "left": "arm"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_arm_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "left": "none"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_ext_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "left": "back"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_back_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "right": "arm"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_arm_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "right": "none"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_ext_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "right": "back"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_back_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_base",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "left": "arm"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_arm_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "left": "none"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_ext_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "left": "back"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_back_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "right": "arm"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_arm_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "right": "none"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_ext_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "right": "back"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_back_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_base",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "left": "arm"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_arm_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "left": "none"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_ext_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "left": "back"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_back_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "right": "arm"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_arm_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "right": "none"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_ext_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "right": "back"
+      },
+      "apply": {
+        "model": "frutigeraero:block/lime_gel_sofa_back_right",
+        "y": 270
+      }
+    }
+  ]
+}
