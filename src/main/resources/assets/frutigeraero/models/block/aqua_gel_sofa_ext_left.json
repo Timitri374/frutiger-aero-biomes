@@ -1,0 +1,51 @@
+{
+  "textures": {
+    "gel": "frutigeraero:block/aqua_gel_block",
+    "base": "frutigeraero:block/gloss_block",
+    "particle": "frutigeraero:block/aqua_gel_block"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        2,
+        0
+      ],
+      "to": [
+        2,
+        7,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            9,
+            2,
+            14
+          ],
+          "texture": "#gel"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            14
+          ],
+          "texture": "#gel"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            14
+          ],
+          "texture": "#gel"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:translucent"
+}

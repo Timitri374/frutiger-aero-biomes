@@ -1,0 +1,138 @@
+{
+  "textures": {
+    "body": "frutigeraero:block/gloss_block",
+    "jug": "frutigeraero:block/aqua_gel_block",
+    "tap": "frutigeraero:block/aqua_gel_block",
+    "particle": "frutigeraero:block/gloss_block"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        3
+      ],
+      "to": [
+        13,
+        16,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            0,
+            13,
+            16
+          ],
+          "texture": "#body"
+        },
+        "south": {
+          "uv": [
+            3,
+            0,
+            13,
+            16
+          ],
+          "texture": "#body"
+        },
+        "east": {
+          "uv": [
+            3,
+            0,
+            13,
+            16
+          ],
+          "texture": "#body"
+        },
+        "west": {
+          "uv": [
+            3,
+            0,
+            13,
+            16
+          ],
+          "texture": "#body"
+        },
+        "up": {
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ],
+          "texture": "#body"
+        },
+        "down": {
+          "uv": [
+            3,
+            3,
+            13,
+            13
+          ],
+          "texture": "#body"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        8,
+        2
+      ],
+      "to": [
+        10,
+        12,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            4,
+            10,
+            8
+          ],
+          "texture": "#tap"
+        },
+        "east": {
+          "uv": [
+            2,
+            4,
+            3,
+            8
+          ],
+          "texture": "#tap"
+        },
+        "west": {
+          "uv": [
+            2,
+            4,
+            3,
+            8
+          ],
+          "texture": "#tap"
+        },
+        "up": {
+          "uv": [
+            6,
+            2,
+            10,
+            3
+          ],
+          "texture": "#tap"
+        },
+        "down": {
+          "uv": [
+            6,
+            2,
+            10,
+            3
+          ],
+          "texture": "#tap"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:translucent"
+}

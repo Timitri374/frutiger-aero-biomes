@@ -1,0 +1,69 @@
+{
+  "textures": {
+    "gel": "frutigeraero:block/lime_gel_block",
+    "base": "frutigeraero:block/gloss_block",
+    "particle": "frutigeraero:block/lime_gel_block"
+  },
+  "elements": [
+    {
+      "from": [
+        14,
+        2,
+        0
+      ],
+      "to": [
+        16,
+        11,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14,
+            5,
+            16,
+            14
+          ],
+          "texture": "#gel"
+        },
+        "west": {
+          "uv": [
+            0,
+            5,
+            14,
+            14
+          ],
+          "texture": "#gel"
+        },
+        "east": {
+          "uv": [
+            0,
+            5,
+            14,
+            14
+          ],
+          "texture": "#gel"
+        },
+        "up": {
+          "uv": [
+            14,
+            0,
+            16,
+            14
+          ],
+          "texture": "#gel"
+        },
+        "down": {
+          "uv": [
+            14,
+            0,
+            16,
+            14
+          ],
+          "texture": "#gel"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:translucent"
+}
