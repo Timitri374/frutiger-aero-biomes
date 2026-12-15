@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "top": "frutigeraero:block/aero_locker_top",
-    "front": "frutigeraero:block/aero_locker_front",
-    "side": "frutigeraero:block/aero_locker_side"
-  }
-}

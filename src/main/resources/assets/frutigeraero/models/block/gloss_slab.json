@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "frutigeraero:block/gloss_block",
-    "top": "frutigeraero:block/gloss_block",
-    "side": "frutigeraero:block/gloss_block"
-  }
-}
